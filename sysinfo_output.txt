@@ -1,0 +1,1 @@
+# PLACEHOLDER - replace by running: ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunal Yadav | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6f8; --surface:#ffffff; --ink:#14232e; --muted:#51636f;
+  --accent:#0e7c86; --accent-ink:#ffffff; --line:#d3dde3; --chip:#e1eff1;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1a21; --surface:#16252e; --ink:#e8f0f3; --muted:#9fb3bd;
+    --accent:#4fc3cc; --accent-ink:#0f1a21; --line:#27404c; --chip:#1d3640; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:1.05rem;line-height:1.65}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:820px;margin:0 auto;padding:0 1.25rem}
+header{padding:4.5rem 0 3rem;border-bottom:1px solid var(--line)}
+h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.05;margin:0 0 .6rem;letter-spacing:-.02em}
+.meta{color:var(--muted);margin:0}
+.meta strong{color:var(--ink)}
+nav{margin-top:1.5rem;display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent)}
+section{padding:3rem 0;border-bottom:1px solid var(--line)}
+h2{font-family:Fraunces,Georgia,serif;font-size:1.8rem;margin:0 0 1rem}
+.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.skills li{background:var(--chip);padding:.3rem .9rem;border-radius:999px;font-weight:600;font-size:.95rem}
+.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:1.4rem 1.5rem}
+.card h3{margin:0 0 .4rem;font-size:1.25rem}
+.card p{margin:0 0 1rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:.5rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{filter:brightness(1.1)}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:.5rem 1.25rem}
+dt{font-weight:600}
+dd{margin:0}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Kunal Yadav</h1>
+    <p class="meta"><strong>KR Mangalam University</strong>, B.Tech CSE, Batch 2026-2030</p>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m a first-year Computer Science student at KR Mangalam University, heading towards a career in Data Science. This semester I learned to work in the Linux terminal, automate tasks with Bash, manage code with Git and GitHub, and pull real data from REST APIs. I’m now building the Python and statistics skills to turn data into answers.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>Linux</li>
+      <li>Bash scripting</li>
+      <li>Git and GitHub</li>
+      <li>Python (learning)</li>
+      <li>REST APIs</li>
+      <li>curl and jq</li>
+      <li>Markdown</li>
+      <li>HTML and CSS</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="card">
+      <h3>DeveloperPortfolio</h3>
+      <p>My Semester 1 capstone: Linux system documentation, Bash automation scripts (system report and folder backup), GitHub and JSONPlaceholder API work with jq, a learning roadmap, and this website.</p>
+      <a class="btn" href="https://github.com/kunalrao7500-tech/DeveloperPortfolio">View on GitHub</a>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <dl>
+      <dt>GitHub</dt><dd><a href="https://github.com/kunalrao7500-tech">github.com/kunalrao7500-tech</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">linkedin.com/in/YOUR-LINKEDIN-ID</a></dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Kunal Yadav, Roll No. 2601420002</div>
+</footer>
+</body>
+</html>
